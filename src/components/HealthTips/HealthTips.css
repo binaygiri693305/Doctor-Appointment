@@ -1,0 +1,98 @@
+.health-tips-section {
+    padding: 60px 0;
+    background: #f8f9fa;
+}
+
+.health-tips-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 30px;
+    margin-bottom: 60px;
+}
+
+.health-tip-card {
+    background: white;
+    border-radius: 15px;
+    padding: 30px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.health-tip-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.tip-icon {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.tip-title {
+    color: #2c3e50;
+    margin-bottom: 15px;
+    font-size: 1.3rem;
+    font-weight: 600;
+}
+
+.tip-content {
+    color: #6c757d;
+    line-height: 1.6;
+    font-size: 1rem;
+}
+
+.health-tips-cta {
+    background: linear-gradient(135deg, #007bff, #0056b3);
+    color: white;
+    padding: 50px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,123,255,0.2);
+}
+
+.health-tips-cta h3 {
+    margin-bottom: 15px;
+    font-size: 2rem;
+}
+
+.health-tips-cta p {
+    margin-bottom: 25px;
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+.cta-button {
+    display: inline-block;
+    background: white;
+    color: #007bff;
+    padding: 15px 30px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.cta-button:hover {
+    background: #f8f9fa;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+@media (max-width: 768px) {
+    .health-tips-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .health-tip-card {
+        padding: 20px;
+    }
+
+    .health-tips-cta {
+        padding: 30px 20px;
+    }
+
+    .health-tips-cta h3 {
+        font-size: 1.5rem;
+    }
+}

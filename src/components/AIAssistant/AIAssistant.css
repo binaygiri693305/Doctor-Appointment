@@ -1,0 +1,160 @@
+.ai-assistant-section {
+    padding: 60px 0;
+    background: #f8f9fa;
+}
+
+.ai-assistant-card {
+    background: white;
+    border-radius: 15px;
+    padding: 40px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    margin-bottom: 30px;
+}
+
+.ai-assistant-card h3 {
+    color: #2c3e50;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.ai-disclaimer {
+    background: #fff3cd;
+    border: 1px solid #ffeaa7;
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 30px;
+    color: #856404;
+    font-size: 14px;
+}
+
+.ai-form .form-group {
+    margin-bottom: 25px;
+}
+
+.ai-form label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #2c3e50;
+}
+
+.ai-form textarea {
+    width: 100%;
+    padding: 15px;
+    border: 2px solid #e9ecef;
+    border-radius: 8px;
+    font-size: 16px;
+    resize: vertical;
+    transition: border-color 0.3s ease;
+}
+
+.ai-form textarea:focus {
+    outline: none;
+    border-color: #007bff;
+}
+
+.ai-submit-btn {
+    background: linear-gradient(135deg, #007bff, #0056b3);
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    width: 100%;
+}
+
+.ai-submit-btn:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0,123,255,0.3);
+}
+
+.ai-submit-btn:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+.ai-response {
+    margin-top: 30px;
+    padding: 25px;
+    background: #f8f9fa;
+    border-radius: 10px;
+    border-left: 4px solid #007bff;
+}
+
+.ai-response h4 {
+    color: #2c3e50;
+    margin-bottom: 15px;
+}
+
+.ai-error-message {
+    margin-top: 20px;
+    padding: 15px;
+    background: #f8d7da;
+    border: 1px solid #f5c6cb;
+    border-radius: 8px;
+    color: #842029;
+}
+
+.response-content {
+    color: #495057;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.response-actions {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.book-appointment-btn,
+.emergency-btn {
+    padding: 12px 20px;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    display: inline-block;
+    text-align: center;
+}
+
+.book-appointment-btn {
+    background: #28a745;
+    color: white;
+    border: none;
+}
+
+.book-appointment-btn:hover {
+    background: #218838;
+    transform: translateY(-1px);
+}
+
+.emergency-btn {
+    background: #dc3545;
+    color: white;
+    border: none;
+}
+
+.emergency-btn:hover {
+    background: #c82333;
+    transform: translateY(-1px);
+}
+
+@media (max-width: 768px) {
+    .ai-assistant-card {
+        padding: 20px;
+    }
+
+    .response-actions {
+        flex-direction: column;
+    }
+
+    .book-appointment-btn,
+    .emergency-btn {
+        width: 100%;
+    }
+}
